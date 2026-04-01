@@ -1,6 +1,6 @@
 This project uses a 3D CNN to detect lung cancer from 3D CT cubes generated from the LIDC-IDRI dataset.
 
-The model is trained to classify 3D CT cubes of size 48x48x48 as:
+The model is trained to classify 3D CT cubes of the size 48x48x48 as:
 
 1 Positive (cancerous)
 0 Negative (healthy)
