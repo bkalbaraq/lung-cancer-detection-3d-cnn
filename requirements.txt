@@ -1,9 +1,9 @@
-numpy
+numpy<2
 scipy
 scikit-image
-pydicom
-tqdm
-pylidc
-tensorflow 2.10
-matplotlib
 scikit-learn
+pydicom
+pylidc
+tqdm
+matplotlib
+tensorflow==2.10.*
